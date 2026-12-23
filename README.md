@@ -1,4 +1,4 @@
-# Hey, I'm Choo 🐱👔
+# Hey, I'm Choo 
 
 **AI writes most of my code. I decide what gets built and what gets merged.**
 
