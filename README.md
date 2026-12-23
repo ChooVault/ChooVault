@@ -1,32 +1,28 @@
-# Hey, I'm Choo 
+# Choo
 
-**AI writes most of my code. I decide what gets built and what gets merged.**
+Developer working with Rust, Python and web technologies.
+Current focus: transaction analysis for anti-money laundering and computer vision.
 
-No pretending I typed it all by hand at 3 a.m.
+## Projects
 
-## How I actually code
+| Project | Description | Tech | Status |
+| --- | --- | --- | --- |
+| **AML detection** | Detects ring and chain patterns in transaction data, including benchmarking | | Private, in development |
+| **camera-vision** | Computer vision with tracking | | Private, in development |
+| **pagewright** | Details to follow | Rust | Private, in development |
+| **Discord support bot** | Ticket system, admin commands and keyword-based FAQ matching | Python, discord.py | Completed |
+| **ChooCode.de** | Personal portfolio website | HTML, CSS, JavaScript | In development |
 
-1. **Plan:** I decide what to build and what "done" means
-2. **Generate:** AI writes the first version
-3. **Review:** I go through the diff and question it
-4. **Break it:** I run it and see what falls apart
-5. **Merge or bin it:** if it holds up, on to the next feature
+## Development approach
 
-## What I'm working on
+I work AI-assisted: I define requirements and scope, use AI for implementation, and review and test changes before merging them.
 
-- 🔍 **AML detection:** finding rings and chains in transactions, with honest benchmarks
-- 📷 **camera-vision:** computer vision with tracking
-- 🦀 **pagewright:** my current Rust project
+## Tech stack
 
-## What I've built
-
-- 🎫 **Discord support bot:** Python, ticket system and FAQ matching
-- 🌐 **ChooCode.de:** my portfolio, currently under construction
-
-## Stack
-
-`Rust` `Python` `JavaScript` `HTML/CSS` `discord.py`
+**Languages:** Rust, Python, JavaScript, HTML, CSS  
+**Libraries:** discord.py  
+**Tools:** Git, GitHub
 
 ---
 
-🚧 Repos are still private. I'm cleaning them up before they go public.
+Repositories will be published once they are documented and reviewed.
