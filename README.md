@@ -5,12 +5,11 @@ Current focus: transaction analysis for anti-money laundering and computer visio
 
 ## Projects
 
-| Project | Description | Tech | Status |
-| --- | --- | --- | --- |
-| **AML detection** | Detects ring and chain patterns in transaction data, including benchmarking | | Private, in development |
-| **camera-vision** | Computer vision with tracking | | Private, in development |
-| **pagewright** | Details to follow | Rust | Private, in development |
-| **ChooCode.de** | Personal portfolio website | HTML, CSS, JavaScript | In development |
+| Project | Description | Status |
+| --- | --- | --- |
+| **AML detection** | Detects ring and chain patterns in transaction data, including benchmarking | Private, in development |
+| **camera-vision** | Computer vision with tracking | Private, in development |
+| **ChooCode.de** | Personal portfolio website | In development |
 
 ## Development approach
 
@@ -19,7 +18,6 @@ I work AI-assisted: I define requirements and scope, use AI for implementation, 
 ## Tech stack
 
 **Languages:** Rust, Python, JavaScript, HTML, CSS  
-**Libraries:** discord.py  
 **Tools:** Git, GitHub
 
 ---
