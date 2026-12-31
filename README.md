@@ -1,7 +1,7 @@
 # Choo
 
 Developer working with Rust, Python and web technologies.
-Current focus: Hyperion, a PDF app for the desktop, transaction analysis for anti-money laundering, and computer vision.
+Current focus: Hyperion (a PDF app for the desktop), Parity (a Discord bot for mod teams) and transaction analysis for anti-money laundering.
 
 ## Projects
 
@@ -9,7 +9,7 @@ Current focus: Hyperion, a PDF app for the desktop, transaction analysis for ant
 | --- | --- | --- |
 | **[Hyperion](https://github.com/ChooVault/hyperion-downloads)** | PDF app that works offline: edit, redact, sign, convert and recognize text. For Windows, macOS and Linux | [Released, free download](https://github.com/ChooVault/hyperion-downloads/releases/latest) |
 | **AML detection** | Detects ring and chain patterns in transaction data, including benchmarking | Private, in development |
-| **camera-vision** | Computer vision with tracking | Private, in development |
+| **[Parity](https://parity.choocode.de)** | Discord bot for mod teams: shows what your standard says for every case and how you decided last time. A human always decides | Early access, invite coming soon |
 | **ChooCode.de** | Personal portfolio website | In development |
 
 ## Development approach
