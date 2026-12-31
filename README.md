@@ -1,7 +1,7 @@
 # Choo
 
 Developer working with Rust, Python and web technologies.
-Current focus: Hyperion, a PDF app for the desktop, Parity, a Discord bot for mod teams, and transaction analysis for anti-money laundering.
+Current focus: Hyperion (a PDF app for the desktop), Parity (a Discord bot for mod teams) and transaction analysis for anti-money laundering.
 
 ## Projects
 
